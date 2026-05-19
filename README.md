@@ -1,2 +1,7 @@
-# demo-inmobiliaria-studio-center
-Demo web para Inmobiliaria Studio Center — diseñada por eterlab.
+# Inmobiliaria Studio Center
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
